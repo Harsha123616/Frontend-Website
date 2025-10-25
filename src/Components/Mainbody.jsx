@@ -17,19 +17,19 @@ function Mainbody() {
                 realms of Classical physics: Newtonian mechanics
               </p>
 
-              {/* Hover Arrow */}
+              {/* Hover Animation for Arrow */}
               <a
                 href="#"
                 className="group inline-flex items-center text-teal-600 font-semibold text-lg hover:text-teal-700 transition"
               >
                 Learn More
-                <span className="ml-2 inline-block transform transition-transform duration-300 group-hover:translate-x-1">
+                <span className="ml-2 inline-block transform transition-transform duration-300 ease-out group-hover:translate-x-[5px]">
                   <i className="fas fa-arrow-right"></i>
                 </span>
               </a>
             </div>
 
-            {/* Right Cards */}
+            {/* Right Content */}
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
               <div className="bg-white border border-gray-200 rounded-lg p-8 shadow-sm hover:shadow-lg transition duration-300">
                 <div className="w-16 h-16 bg-teal-100 rounded-lg flex items-center justify-center mb-6">
