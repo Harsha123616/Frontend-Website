@@ -23,11 +23,8 @@ function Mainbody() {
                 className="group inline-flex items-center text-teal-600 font-semibold text-lg hover:text-teal-700 transition"
               >
                 Learn More
-                <span
-                  className="ml-2 inline-block transform transition-transform duration-300"
-                  style={{ display: "inline-block" }}
-                >
-                  <i className="fas fa-arrow-right group-hover:translate-x-[5px]"></i>
+                <span className="ml-2 inline-block transform transition-transform duration-300 group-hover:translate-x-1">
+                  <i className="fas fa-arrow-right"></i>
                 </span>
               </a>
             </div>
